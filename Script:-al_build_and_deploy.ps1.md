@@ -40,7 +40,7 @@ Setup is mandatory. Defines folder where is placed the project (without project 
 Setup is mandatory. Defines where the application file should be built and stored. It can be the same value as `$FolderForRepository` setup 
 <br /><br /> For example: <br /> <br />
 `$OutputPathForApp = 'C:\MyALProjects\'`  
-<br /><br />or<br /><br /> 
+<br />or<br /><br /> 
 `$OutputPathForApp = 'C:\FolderWherePullFromGit\'` 
 
 ## Git Setup
@@ -49,6 +49,13 @@ Setup is mandatory. Defines where the application file should be built and store
 Setup is not mandatory. It is needed only if pull from git repository is switch on.  Describes the url where the git repository is stored<br /><br /> For example: <br /> <br />
 `$GitRepositoryPath = 'https://github.com/mynavblog/PowerShell-for-NAV'`
 
+### `$BranchName`
+Setup is not mandatory. It is needed only if pull from git repository is switch on.  Describes the branch which need to be pulled<br /><br /> For example: <br /> <br />
+`$BranchName = 'master'`
+
+### `$CommitDescription`
+Setup is not mandatory. It is needed only if pull from git repository is switch on and change application version is switch on.  Define description which will be added to Commit after app.json file will be changed and updated on repository. To the value will be added version value<br /><br /> For example: <br /> <br />
+`$CommitDescription = 'Version change to '`
 
 # Script Options
 
