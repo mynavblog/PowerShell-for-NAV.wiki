@@ -3,6 +3,7 @@ Script is prepared to automatically build and deploy Dynamics NAV app developed 
 * Pull latest version from Git repository
 * Uninstall and Unpublish App in Dynamics NAV
 * Change version of Application in App.json
+* Build the app file ready for publishing
 * Publish and Install Application in Dynamics NAV
 * Push app.json file with newest version to Git repository
 
