@@ -9,6 +9,10 @@ Script is prepared to automatically build and deploy Dynamics NAV app developed 
 # Script Setup
 
 This section described necessary setup for running the script.
+## AL Compiler Setup
+Before using the script it is necessary to define path to AL compiler. To find setup please look for line `#AL Compiler Path Setup`.
+
+Note: Compiler can be found as default in: `C:\Users\<username>\.vscode\extensions\microsoft.al-0.12.<version>\bin`. If you want to put the compiler in separate folder - it is possible. Copy folder `C:\Users\<username>\.vscode\extensions\microsoft.al-0.12.<version>\` to shared folder for example `C:\ALLang\`
 
 ## NAV Setup
 
@@ -31,7 +35,7 @@ Setup is mandatory. Describes name of project which is used in Visual Studio Cod
 
 ### `$FolderForRepository`
 Setup is mandatory. Defines folder where is placed the project (without project name). If project is pull from git repository this folder must exist but should be empty  
-<br /><br /> For example: <br /> <br />
+<br /> For example: <br /> <br />
 `$FolderForRepository = 'C:\MyALProjects\'`  
 <br />or<br /><br /> 
 `$FolderForRepository = 'C:\FolderWherePullFromGit\'` 
@@ -63,5 +67,11 @@ Script options allows to switch on and switch off parts of the script. Options c
 
 ### `$UnpublishAppBefore`
 
+`$true` or `$false`. Allows to uninstall and unpublish app before deployment. 
+
 ### `$PublishApp `
 
+`$true` or `$false`. Allows to publish and install app before deployment. If application had been installed before and version had been changed script is performing `Sync-NAVTenant`, `Sync-NAVApp` and `Start-NAVAppDataUpgrade` functions to upgrade the application
+
+### `$GenerateApp`
+`$true` or `$false`. Allows to generate new application file for publishing before publish the app.
