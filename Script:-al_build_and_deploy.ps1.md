@@ -1,7 +1,29 @@
 # Purpose
-Script is prepared to automatically build and deploy Dynamics NAV app developed in AL language. Script allows to:
-* Uninstall and Unpublish App in Dynamics NAV
+Script is prepared to automatically build and deploy Dynamics NAV app developed in AL language. Script allows to (in order of processing):
 * Pull latest version from Git repository
+* Uninstall and Unpublish App in Dynamics NAV
 * Change version of Application in App.json
 * Publish and Install Application in Dynamics NAV
 * Push app.json file with newest version to Git repository
+
+# Script Setup
+
+This section described necessary setup for running the script.
+
+## NAV Setup
+
+### `$ServerInstance` 
+Setup is mandatory. Describes the Dynamics NAV Server Instance. It is a must to be able to uninstall, install, publish and unpublish the app.
+
+### `$AppName`
+Setup is mandatory. Describes the application name. It is a must to be able to uninstall, install, publish and unpublish the app. It should be the same as in app.json file in AL project
+
+
+# Script Options
+
+Script options allows to switch on and switch off parts of the script. Options can run separately if needed (if not specify below)
+
+### `$UnpublishAppBefore`
+
+### `$PublishApp `
+
