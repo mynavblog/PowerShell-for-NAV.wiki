@@ -23,6 +23,10 @@ Setup is mandatory. Describes the application name. It is a must to be able to u
 ### `$ProjectName`
 Setup is mandatory. Describes name of project which is used in Visual Studio Code (folder which contains the files). This parameter is used to prepare the Application file to publish it in Dynamics NAV
 
+### `$FolderForRepository`
+Setup is mandatory. Defines folder where is placed the project (without project name). If project is pull from git repository this folder must exist but should be empty  <br /><br /> For example: <br /> <br />
+`$FolderForRepository = 'C:\MyALProjects\'`  or `$FolderForRepository = 'C:\FolderWherePullFromGit\'` 
+
 # Script Options
 
 Script options allows to switch on and switch off parts of the script. Options can run separately if needed (if not specify below)
