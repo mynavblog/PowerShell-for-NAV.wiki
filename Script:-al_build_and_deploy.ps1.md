@@ -75,3 +75,8 @@ Script options allows to switch on and switch off parts of the script. Options c
 
 ### `$GenerateApp`
 `$true` or `$false`. Allows to generate new application file for publishing before publish the app.
+
+### `$ChangeAppVersion`
+Allows to change the version of application in app.json file in schema X.X.X.X (each X can be `$true` or `$false`)  Only one value should be true (if more then one update from left and set 0 to next parameters)
+<br /><br /> For example: <br /> <br />
+`$ChangeAppVersion = $false,$false,$false,$true`
