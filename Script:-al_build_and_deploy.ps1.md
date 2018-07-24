@@ -12,7 +12,7 @@ This section described necessary setup for running the script.
 ## AL Compiler Setup
 Before using the script it is necessary to define path to AL compiler. To find setup please look for line `#AL Compiler Path Setup`.
 
-Note: Compiler can be found as default in: `C:\Users\<username>\.vscode\extensions\microsoft.al-0.12.<version>\bin`. If you want to put the compiler in separate folder - it is possible. Copy folder `C:\Users\<username>\.vscode\extensions\microsoft.al-0.12.<version>\` to shared folder for example `C:\ALLang\`
+**Note:** Compiler can be found as default in: `C:\Users\<username>\.vscode\extensions\microsoft.al-0.12.<version>\bin`. If you want to put the compiler in separate folder - it is possible. Copy folder `C:\Users\<username>\.vscode\extensions\microsoft.al-0.12.<version>\` to shared folder for example `C:\ALLang\`
 
 ## NAV Setup
 
@@ -51,7 +51,9 @@ Setup is mandatory. Defines where the application file should be built and store
 
 ### `$GitRepositoryPath`
 Setup is not mandatory. It is needed only if pull from git repository is switch on.  Describes the url where the git repository is stored<br /><br /> For example: <br /> <br />
-`$GitRepositoryPath = 'https://github.com/mynavblog/PowerShell-for-NAV'`
+`$GitRepositoryPath = 'https://github.com/mynavblog/ALProject1`
+
+**Note:** user which run the script need to have permission to pull repository and push the changes to repository. It is advised to add to the script also setup for user privileges.
 
 ### `$BranchName`
 Setup is not mandatory. It is needed only if pull from git repository is switch on.  Describes the branch which need to be pulled<br /><br /> For example: <br /> <br />
