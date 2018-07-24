@@ -18,6 +18,10 @@ Setup is mandatory. Describes the Dynamics NAV Server Instance. It is a must to 
 ### `$AppName`
 Setup is mandatory. Describes the application name. It is a must to be able to uninstall, install, publish and unpublish the app. It should be the same as in app.json file in AL project
 
+## Folders Setup
+
+### `$ProjectName`
+Setup is mandatory. Describes name of project which is used in Visual Studio Code (folder which contains the files). This parameter is used to prepare the Application file to publish it in Dynamics NAV
 
 # Script Options
 
