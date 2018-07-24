@@ -14,18 +14,24 @@ This section described necessary setup for running the script.
 
 ### `$ServerInstance` 
 Setup is mandatory. Describes the Dynamics NAV Server Instance. It is a must to be able to uninstall, install, publish and unpublish the app.
+<br /><br /> For example: <br /> <br />
+`$ServerInstance = 'DynamicsNAV110'`
 
 ### `$AppName`
 Setup is mandatory. Describes the application name. It is a must to be able to uninstall, install, publish and unpublish the app. It should be the same as in app.json file in AL project
+<br /><br /> For example: <br /> <br />
+`$AppName = 'ALProject1'`
 
 ## Folders Setup
 
 ### `$ProjectName`
 Setup is mandatory. Describes name of project which is used in Visual Studio Code (folder which contains the files). This parameter is used to prepare the Application file to publish it in Dynamics NAV
+<br /><br /> For example: <br /> <br />
+`$ProjectName = 'ALProject1`
 
 ### `$FolderForRepository`
 Setup is mandatory. Defines folder where is placed the project (without project name). If project is pull from git repository this folder must exist but should be empty  <br /><br /> For example: <br /> <br />
-`$FolderForRepository = 'C:\MyALProjects\'`  or `$FolderForRepository = 'C:\FolderWherePullFromGit\'` 
+`$FolderForRepository = 'C:\MyALProjects\'`  <br /><br />or<br /><br /> `$FolderForRepository = 'C:\FolderWherePullFromGit\'` 
 
 # Script Options
 
